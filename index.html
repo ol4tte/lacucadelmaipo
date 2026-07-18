@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ============================================= -->
+  <!-- SEO: edita título y descripción según necesites -->
+  <!-- ============================================= -->
+  <title>La Cuca del Maipo | Parrillada, Centro de Eventos y Música en Vivo</title>
+  <meta name="description" content="La Cuca del Maipo: parrillada, centro de eventos y música en vivo. Av. Pdte. Jorge Alessandri Rodríguez 4555, San Bernardo. Abierto todos los días. Reserva tu mesa.">
+  <meta name="theme-color" content="#1b120d">
+
+  <!-- EDITAR: reemplaza por tu propio favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔥</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============================================= -->
+  <!-- BOTON VOLVER ARRIBA -->
+  <!-- ============================================= -->
+  <button id="backToTop" class="back-to-top" aria-label="Volver arriba">↑</button>
+
+  <!-- ============================================= -->
+  <!-- BOTONES FLOTANTES -->
+  <!-- ============================================= -->
+  <div class="floating-buttons">
+    <!-- EDITAR NUMERO: cambia 56957595200 por tu WhatsApp con código de país -->
+    <a href="https://wa.me/56957595200?text=Hola%2C%20quiero%20hacer%20una%20reserva." class="float-btn float-whatsapp" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m0 1.67c2.2 0 4.26.86 5.82 2.42a8.2 8.2 0 0 1 2.41 5.82c0 4.54-3.7 8.24-8.25 8.24a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.55 3.7-8.24 8.26-8.24M8.53 7.33c-.16 0-.43.06-.66.31c-.22.25-.86.84-.86 2.05c0 1.21.88 2.38 1 2.55c.12.16 1.7 2.72 4.2 3.71c2.07.83 2.49.66 2.94.62c.45-.04 1.46-.6 1.66-1.17c.2-.58.2-1.08.14-1.18c-.06-.1-.22-.16-.45-.28c-.24-.12-1.46-.72-1.68-.8c-.23-.08-.39-.12-.56.12c-.16.24-.64.8-.78.97c-.14.16-.29.18-.53.06c-.24-.12-1.02-.38-1.94-1.2c-.72-.64-1.2-1.43-1.35-1.67c-.14-.24-.02-.37.11-.49c.11-.11.24-.29.36-.43c.12-.14.16-.24.24-.4c.08-.16.04-.31-.02-.43c-.06-.12-.56-1.36-.78-1.86c-.2-.48-.4-.42-.56-.42Z"/></svg>
+    </a>
+    <!-- EDITAR CORREO -->
+    <a href="mailto:correo@lacucadelmaipo.cl?subject=Consulta%20desde%20la%20web" class="float-btn float-email" aria-label="Escríbenos un correo">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="m22 6-10 7L2 6"/></svg>
+    </a>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- NAVBAR -->
+  <!-- ============================================= -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#inicio" class="nav-logo">La Cuca <span class="logo-del">del Maipo</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#menu">Menú</a>
+        <a href="#galeria">Galería</a>
+        <a href="#opiniones">Opiniones</a>
+        <a href="#reservas">Reservas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a href="#reservas" class="btn btn-ember nav-cta">Reservar Mesa</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============================================= -->
+  <!-- HERO -->
+  <!-- ============================================= -->
+  <section id="inicio" class="hero">
+    <!-- EDITAR IMAGEN DE FONDO -->
+    <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1740&auto=format&fit=crop');"></div>
+    <div class="hero-overlay"></div>
+    <div class="embers" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="hero-content">
+      <p class="eyebrow">San Bernardo · Desde siempre a las brasas</p>
+      <!-- EDITAR NOMBRE / ESLOGAN -->
+      <h1 class="hero-title">La Cuca <span class="hero-title-sub">del Maipo</span></h1>
+      <p class="hero-slogan">Parrillada · Centro de eventos · Música en vivo</p>
+      <p class="hero-desc">Carne a las brasas, mesas largas y música que no para. Abiertos todos los días, con orquesta en vivo y pista de baile las noches de fin de semana.</p>
+
+      <div class="hero-actions">
+        <a href="#reservas" class="btn btn-ember">Reservar Mesa</a>
+        <a href="#menu" class="btn btn-outline">Ver Menú</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">3.7</span>
+          <span class="stat-label">★ de 740 opiniones en Google</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">7&nbsp;días</span>
+          <span class="stat-label">a la semana abiertos</span>
+        </div>
+      </div>
+    </div>
+    <a href="#nosotros" class="scroll-cue" aria-label="Bajar">
+      <span></span>
+    </a>
+  </section>
+
+  <div class="grate-divider" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+  <!-- ============================================= -->
+  <!-- SOBRE NOSOTROS -->
+  <!-- ============================================= -->
+  <section id="nosotros" class="section about reveal">
+    <div class="about-grid">
+      <div class="about-image">
+        <!-- EDITAR IMAGEN DEL LOCAL -->
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=1631&auto=format&fit=crop" alt="Interior del local La Cuca del Maipo" loading="lazy">
+      </div>
+      <div class="about-text">
+        <p class="eyebrow">Nuestra historia</p>
+        <h2>Fuego, familia y fiesta criolla</h2>
+        <!-- EDITAR TEXTO DESCRIPTIVO -->
+        <p>La Cuca del Maipo nació como un quincho de San Bernardo y hoy es centro de eventos: parrilladas, tablas para compartir y una carta de tragos completa, con música en vivo que transforma la noche en fiesta.</p>
+        <p>Nuestros clientes destacan las parrilladas abundantes y variadas, el ambiente animado y la pista de baile con orquesta en vivo — la combinación perfecta para una noche larga entre amigos, cumpleaños o eventos.</p>
+        <div class="about-badges">
+          <span class="badge">🔥 Parrilla al carbón</span>
+          <span class="badge">🎶 Música en vivo</span>
+          <span class="badge">💃 Centro de eventos</span>
+          <span class="badge">📅 Abierto los 7 días</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="grate-divider" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+  <!-- ============================================= -->
+  <!-- MENU -->
+  <!-- ============================================= -->
+  <section id="menu" class="section menu-section reveal">
+    <p class="eyebrow center">La carta completa</p>
+    <h2 class="section-title center">Nuestro Menú</h2>
+    <p class="section-sub center">Precios y platos de nuestra carta oficial. Los valores pueden variar; consulta al momento de reservar.</p>
+
+    <div class="menu-tabs" id="menuTabs">
+      <button class="menu-tab active" data-cat="tablas">Tablas y Picoteos</button>
+      <button class="menu-tab" data-cat="parrilla">Parrilla</button>
+      <button class="menu-tab" data-cat="pescados">Pescados y Mariscos</button>
+      <button class="menu-tab" data-cat="pastas">Pastas y Salsas</button>
+      <button class="menu-tab" data-cat="ensaladas">Ensaladas</button>
+      <button class="menu-tab" data-cat="acompanamientos">Acompañamientos</button>
+      <button class="menu-tab" data-cat="postres">Postres y Cafetería</button>
+      <button class="menu-tab" data-cat="tragos">Tragos y Cócteles</button>
+      <button class="menu-tab" data-cat="vinos">Vinos</button>
+      <button class="menu-tab" data-cat="licores">Piscos, Ron, Gin, Whisky y Vodka</button>
+      <button class="menu-tab" data-cat="cervezas">Cervezas y Bebidas</button>
+      <button class="menu-tab" data-cat="promociones">Promociones</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+      <!-- Las tarjetas se generan con JavaScript desde script.js (variable MENU_DATA) -->
+    </div>
+  </section>
+
+  <div class="grate-divider" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+  <!-- ============================================= -->
+  <!-- GALERIA -->
+  <!-- ============================================= -->
+  <section id="galeria" class="section gallery-section reveal">
+    <p class="eyebrow center">Un vistazo</p>
+    <h2 class="section-title center">Galería</h2>
+    <p class="section-sub center">EDITAR: reemplaza por fotos reales del local, la parrilla y las noches de orquesta.</p>
+
+    <div class="gallery-grid">
+      <!-- EDITAR IMAGENES -->
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?q=80&w=1200&auto=format&fit=crop" alt="Parrillada de carnes" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop" alt="Carne a la parrilla" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200&auto=format&fit=crop" alt="Mesa servida" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=80&w=1200&auto=format&fit=crop" alt="Ambiente del restaurante" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop" alt="Copas y tragos" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=1200&auto=format&fit=crop" alt="Noche de música en vivo" loading="lazy"></div>
+    </div>
+  </section>
+
+  <div class="grate-divider" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+  <!-- ============================================= -->
+  <!-- OPINIONES -->
+  <!-- ============================================= -->
+  <section id="opiniones" class="section reviews-section reveal">
+    <p class="eyebrow center">Lo que dicen</p>
+    <h2 class="section-title center">Opiniones de Clientes</h2>
+    <p class="section-sub center">Ejemplos editables — reemplázalos por opiniones reales de tus clientes.</p>
+
+    <div class="reviews-carousel">
+      <button class="carousel-arrow prev" id="prevReview" aria-label="Opinión anterior">‹</button>
+      <div class="reviews-track" id="reviewsTrack">
+        <!-- Tarjetas generadas por script.js desde REVIEWS_DATA -->
+      </div>
+      <button class="carousel-arrow next" id="nextReview" aria-label="Siguiente opinión">›</button>
+    </div>
+    <div class="carousel-dots" id="reviewDots"></div>
+  </section>
+
+  <div class="grate-divider" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+  <!-- ============================================= -->
+  <!-- RESERVAS -->
+  <!-- ============================================= -->
+  <section id="reservas" class="section reservas-section reveal">
+    <div class="reservas-grid">
+      <div class="reservas-text">
+        <p class="eyebrow">Mesas grandes bienvenidas</p>
+        <h2>Reserva tu Mesa</h2>
+        <p>Completa el formulario y te confirmaremos por WhatsApp o correo. Para grupos de más de 15 personas, escríbenos directamente.</p>
+        <ul class="reservas-list">
+          <li>Confirmación en menos de 24 horas</li>
+          <li>Ideal para cumpleaños y celebraciones</li>
+          <li>Música en vivo los fines de semana</li>
+        </ul>
+      </div>
+
+      <form id="reservaForm" class="reservas-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required>
+            <span class="form-error">Ingresa tu nombre</span>
+          </div>
+          <div class="form-group">
+            <label for="apellido">Apellido</label>
+            <input type="text" id="apellido" name="apellido" required>
+            <span class="form-error">Ingresa tu apellido</span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="correo">Correo</label>
+            <input type="email" id="correo" name="correo" required>
+            <span class="form-error">Ingresa un correo válido</span>
+          </div>
+          <div class="form-group">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="+56 9 1234 5678" required>
+            <span class="form-error">Ingresa tu teléfono</span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fecha">Fecha</label>
+            <input type="date" id="fecha" name="fecha" required>
+            <span class="form-error">Selecciona una fecha</span>
+          </div>
+          <div class="form-group">
+            <label for="hora">Hora</label>
+            <input type="time" id="hora" name="hora" required>
+            <span class="form-error">Selecciona una hora</span>
+          </div>
+          <div class="form-group">
+            <label for="personas">Personas</label>
+            <input type="number" id="personas" name="personas" min="1" max="60" value="2" required>
+            <span class="form-error">Indica cuántas personas</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="mensaje">Mensaje (opcional)</label>
+          <textarea id="mensaje" name="mensaje" rows="3" placeholder="Cumpleaños, alergias, mesa cerca del escenario, etc."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-ember form-submit">Reservar</button>
+        <p class="form-success" id="formSuccess">¡Listo! Te contactaremos para confirmar tu reserva.</p>
+      </form>
+    </div>
+  </section>
+
+  <div class="grate-divider" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+  <!-- ============================================= -->
+  <!-- CONTACTO -->
+  <!-- ============================================= -->
+  <section id="contacto" class="section contact-section reveal">
+    <p class="eyebrow center">Encuéntranos</p>
+    <h2 class="section-title center">Contacto</h2>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item">
+          <span class="contact-icon">📍</span>
+          <div>
+            <h4>Dirección</h4>
+            <!-- Dirección real -->
+            <p>Av. Pdte. Jorge Alessandri Rodríguez 4555, San Bernardo, Región Metropolitana</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">📞</span>
+          <div>
+            <h4>Reservas 1</h4>
+            <p>+56 9 5759 5200</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">📞</span>
+          <div>
+            <h4>Reservas 2</h4>
+            <p>+56 9 9393 5973</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">✉️</span>
+          <div>
+            <!-- EDITAR CORREO -->
+            <h4>Correo</h4>
+            <p>correo@lacucadelmaipo.cl</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">🕑</span>
+          <div>
+            <h4>Horario</h4>
+            <p>Abierto Lunes a Domingo<br>Menú ejecutivo: Lun a Vie, 13:00–16:00&nbsp;hrs<br>Fin de semana: hasta las 2:00&nbsp;AM</p>
+          </div>
+        </div>
+
+        <div class="contact-actions">
+          <a href="https://wa.me/56957595200?text=Hola%2C%20quiero%20hacer%20una%20reserva." class="btn btn-ember" target="_blank" rel="noopener">WhatsApp Reservas 1</a>
+          <a href="https://wa.me/56993935973?text=Hola%2C%20quiero%20hacer%20una%20reserva." class="btn btn-ember" target="_blank" rel="noopener">WhatsApp Reservas 2</a>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Av.+Pdte.+Jorge+Alessandri+Rodriguez+4555,+San+Bernardo" class="btn btn-outline" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+
+      <!-- MAPA: solo debes reemplazar la dirección en el src si cambia -->
+      <div class="contact-map">
+        <iframe
+          title="Ubicación La Cuca del Maipo"
+          src="https://www.google.com/maps?q=Av.+Pdte.+Jorge+Alessandri+Rodriguez+4555,+San+Bernardo&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- FOOTER -->
+  <!-- ============================================= -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="nav-logo">La Cuca <span class="logo-del">del Maipo</span></span>
+        <p>Parrillada, centro de eventos y música en vivo en San Bernardo.</p>
+      </div>
+
+      <div class="footer-col">
+        <h5>Horario</h5>
+        <p>Abierto Lun a Dom<br>Menú ejec. Lun-Vie 13-16 hrs</p>
+      </div>
+
+      <div class="footer-col">
+        <h5>Síguenos</h5>
+        <div class="footer-socials">
+          <!-- EDITAR: agrega tu Facebook cuando lo tengas -->
+          <a href="https://www.instagram.com/lacucadelmaipo/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+          <a href="#" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+          <a href="https://www.tiktok.com/@lacucadelmaipo" target="_blank" rel="noopener" aria-label="TikTok">TikTok</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> La Cuca del Maipo. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
